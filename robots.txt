@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bosswise.github.io/figure-DB/sitemap.xml
