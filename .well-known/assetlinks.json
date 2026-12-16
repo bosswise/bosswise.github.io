@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bosswise.twa",
+        "sha256_cert_fingerprints": ["EF:F4:5F:07:E3:E3:16:4B:0F:06:8E:2F:2D:30:64:E0:B5:C6:58:5B:D2:99:97:56:CE:73:9B:E4:5D:41:60:C9"]
+      }
+    }]
